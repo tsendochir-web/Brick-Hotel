@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=DM+Sans:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/villa.css">
+    <link rel="stylesheet" href="/Rooms.css">
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.30/dist/lenis.css">
+
+    <script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+
+    <script>
+        const lenis = new Lenis({
+            autoRaf: true,
+            lerp: 0.03,
+            smoothWheel: true,
+            wheelMultiplier: 0.8,
+            anchors: true
+        });
+    </script>
+</head>
+<body id="top">
+    <div class="navbar">
+        <div class="logo">
+            <img src="/img/Champagne Gold Brick Hotel Logo.png" width="84px" height="84px">
+        </div>
+        <input type="checkbox" id="tses" class="tses">
+        <label for="tses" class="burger"><span></span></label>
+        <div class="nav">
+            <a href="home.html">Home</a>
+            <a class="aa" href="Rooms.html">Rooms</a>
+            <a href="experience.html">Experience</a>
+            <a href="hotel about us/abooutus.html">About Us</a>
+        </div>
+    </div>
+    <div class="video-hero">
+        <video src="/img/5744429-uhd_3840_2160_30fps (1).mp4" autoplay loop muted playsinline class="video"></video>
+        <div class="texn">
+            <div class="texn-text">
+                <h3>THE ART OF REST</h3>
+                <h1>Rooms &amp; villas</h1>
+                <h2>Private retreats where space, comfort and nature come together.</h2>
+            </div>
+        </div>
+    </div>
+        <div class="text">
+            <h1>ACCOMMODATION</h1>
+            <h3>Find your own sanctuary.</h3>
+            <h5>Every space invites you to unwind, with thoughtful details and warm natural materials.</h5>
+        </div>
+    
+    <div class="rooms">
+        <!-- ehnii uruu -->
+        <div class="room">
+            <img class="room-img" src="/img/Grid row (1).png" alt="">
+
+            <div class="room-text">
+                <h3>85 m² / Twin beds</h3>
+                <h2>Superior Garden House</h2>
+                <h3>A generous garden retreat with private bathroom, bathtub and Wi-Fi.</h3>
+                <button>EXPLORE ROOM ↗</button>
+            </div>
+        </div>
+
+        <!-- 2doh uruu-->
+        <div class="room roomh">
+            <div class="room-text">
+                <h3>335 m² / Private pool</h3>
+                <h2>Royal Pool Villa</h2>
+                <h3>A spacious hideaway for an unforgettable escape.</h3>
+                <button>EXPLORE ROOM ↗</button>
+            </div>
+
+            <img class="room-img" src="/img/image 2.png" alt="">
+        </div>
+        <!-- 3uruu -->
+        <div class="uruu3">
+            <div class="uruu-text ">
+                <h3>52 m²  /  Two double beds</h3>
+                <h2>Deluxe View Room</h2>
+                <h3>Wake to peaceful views and refined natural textures.</h3>
+                <button>EXplore ROOM ↗</button>
+            </div>
+            <img class="room-img"   src="/img/image 1 (1).png" alt="">
+
+        </div>
+        <!-- uruu 4 -->
+        <div class="uruu4">
+            <div class="uruu-text4">
+                <h3>41 m²  /  Queen bed</h3>
+                <h2>Superior View Room</h2>
+                <h3>An intimate sanctuary above the tropical landscape.</h3>
+                <button>EXPLORE ROOM ↗</button>
+            </div>
+            <img class="zurag" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6-9jmWiq8UVs267jye_Ur6lnXTBT0su3-eTnn-iVoghv2K4MluHr94vw8&s=10" alt="">
+        </div>
+
+
+        </div>
+        <!-- saaral -->
+        <div class="grey">
+            <div class="saaral">
+                <h3>YOUR ESCAPE AWAITS</h3>
+                <h1>Make time for yourself.</h1>
+                <h4>A place to slow down, reconnect and simply be.</h4>
+                <button>BOOK YOUR STAY ↗</button>
+            </div>
+        </div>
+        <div class="doodhar">
+            <div class="doodtext">
+                <h3>IN EVERY STAY</h3>
+                <h1>Comfort in the details.</h1>
+                <h3>Complimentary Wi-Fi · Air conditioning · Private bathroom · Hotel amenities</h3>
+            </div>
+        </div>
+    <a class="back-to-top" href="#top" aria-label="Дээш буцах" title="Дээш буцах">↑</a>
+    <script>
+        (() => {
+
+            const root = document.documentElement;
+
+            const backToTop = document.querySelector(".back-to-top");
+            if (backToTop) {
+                backToTop.addEventListener("click", (event) => {
+                    event.preventDefault();
+
+                    const reduceMotion = window.matchMedia(
+                        "(prefers-reduced-motion: reduce)"
+                    ).matches;
+
+                    lenis.scrollTo("#top", {
+                        duration: reduceMotion ? 0 : 1.8,
+                        immediate: reduceMotion,
+                        easing: (progress) => 1 - Math.pow(1 - progress, 3)
+                    });
+                });
+            }
+
+            /* Давхар ажиллахаас хамгаалах */
+
+            if (root.classList.contains("brick-motion-ready")) {
+                return;
+            }
+
+            const reduceMotion = window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+            if (reduceMotion) return;
+
+            root.classList.add("brick-motion-ready");
+
+            if (!("IntersectionObserver" in window)) {
+                return;
+            }
+
+            const observer = new IntersectionObserver(
+
+                (entries) => {
+
+                    entries.forEach((entry) => {
+
+                        const boundary = entry.rootBounds?.bottom
+                            ?? window.innerHeight - 150;
+
+                        const visible =
+                            entry.boundingClientRect.top < boundary;
+
+                        const elements = entry.target.querySelectorAll(
+                            ".brick-image, .brick-copy"
+                        );
+
+                        elements.forEach((element) => {
+
+                            element.classList.toggle(
+                                "brick-visible",
+                                visible
+                            );
+
+                        });
+
+                        entry.target.classList.toggle(
+                            "brick-visible",
+                            visible
+                        );
+
+                    });
+
+                },
+
+                {
+                    threshold: 0,
+                    rootMargin: "0px 0px -150px 0px"
+                }
+
+            );
+
+            /* ===== ROOM ANIMATIONS ===== */
+
+            const rooms = document.querySelectorAll(
+                ".room, .uruu3, .uruu4"
+            );
+
+            rooms.forEach((room) => {
+
+                const image = room.querySelector(
+                    ".room-img, .zurag"
+                );
+
+                const text = room.querySelector(
+                    ".room-text, .uruu-text, .uruu-text4"
+                );
+
+                if (!image || !text) return;
+
+
+                /* Image reveal */
+
+                image.classList.add("brick-image");
+
+
+                /* Баруун талд байгаа зургууд */
+
+                if (room.matches(".roomh, .uruu3, .uruu4")) {
+
+                    image.classList.add("brick-image-right");
+
+                }
+
+
+                /* Staggered text */
+
+                text.classList.add("brick-copy");
+
+
+                /* Scroll detection */
+
+                observer.observe(room);
+
+            });
+
+
+            /* ===== SECTION ANIMATION ===== */
+
+            const sections = document.querySelectorAll(
+                ".text, .saaral, .doodtext"
+            );
+
+            sections.forEach((section) => {
+
+                section.classList.add("brick-section");
+
+                observer.observe(section);
+
+            });
+
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiences—BRICK Hotel</title>
+    <link rel="icon" href="img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=DM+Sans:wght@300;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="experience.css">
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.30/dist/lenis.css">
+
+<script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+
+<script>
+    const lenis = new Lenis({
+        autoRaf: true,
+        lerp: 0.03,
+        smoothWheel: true,
+        wheelMultiplier: 0.8,
+        anchors: true
+    });
+</script>
+</head>
+<body>
+
+    <div class="progress"></div>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">
+            <img src="img/Champagne Gold Brick Hotel Logo.png" width="60" height="60" alt="Brick Hotel">
+        </a>
+
+        <input type="checkbox" id="tses" class="tses">
+        <label for="tses" class="burger"><span></span></label>
+
+        <nav class="nav">
+            <a href="home.html">Home</a>
+            <a href="Rooms.html">Rooms</a>
+            <a href="experience.html" class="idevhtei">Experience</a>
+            <a href="hotel about us/abooutus.html" class="about">About Us</a>
+        </nav>
+    </header>
+
+    <div class="main">
+        <video class="mainvideo" src="video/main.mp4" autoplay muted loop playsinline></video>
+
+        <div class="words">
+            <p class="deed">Explore freely</p>
+            <h1 class="mainword">Experiences</h1>
+            <p class="tailbar">Discover the moments that make every stay memorable.</p>
+        </div>
+
+        <a href="#scrolldono" class="guilgeh">Scroll</a>
+    </div> 
+
+    <div class="section1" id="scrolldono">
+        <h2 class="sectionh1">Where Nature Meets Luxury</h2>
+        <p class="section1p">From quiet wellness moments to adventures in nature.</p>
+
+        <div class="egnee">
+            <div class="media">
+                <video src="video/restaurant.mp4" autoplay muted loop playsinline></video>
+            </div>
+            <div class="ug">
+                <span class="dugaar">01</span>
+                <h3>Restaurant</h3>
+                <p>Discover thoughtful dining and relaxed evenings.</p>
+            </div>
+        </div>
+
+        <div class="egnee esreg">
+            <div class="ug">
+                <span class="dugaar">02</span>
+                <h3>Spa & Wellness</h3>
+                <p>Slow down with a peaceful wellness ritual.</p>
+            </div>
+            <div class="media">
+                <video src="video/spa.mp4" autoplay muted loop playsinline></video>
+            </div>
+        </div>
+
+        <div class="egnee">
+            <div class="media">
+                <video src="video/hiking.mp4" autoplay muted loop playsinline></video>
+            </div>
+            <div class="ug">
+                <span class="dugaar">03</span>
+                <h3>Hiking</h3>
+                <p>Reconnect with nature on scenic tropical trails.</p>
+            </div>
+        </div>
+
+        <div class="egnee esreg">
+            <div class="ug">
+                <span class="dugaar">04</span>
+                <h3>Activities</h3>
+                <p>Spend the day by the pool or explore the surroundings.</p>
+            </div>
+            <div class="media">
+                <video src="video/activities.mp4" autoplay muted loop playsinline></video>
+            </div>
+        </div>
+    </div>
+
+    <div class="mid">
+        <p class="deed">Your escape awaits</p>
+        <h2>Make time for yourself.</h2>
+        <p>A place to slow down, reconnect and simply be.</p>
+    </div>
+
+    <div class="brick">
+        <h2>A glimpse of BRICK.</h2>
+        <p>Explore our spaces and surroundings.</p>
+
+        <div class="gallery">
+            <div class="mor">
+                <div class="video">
+                    <video src="video/main.mp4" autoplay muted loop playsinline></video>
+                    <p>Sunset Beach</p>
+                </div>
+                <div class="video">
+                    <video src="video/activities.mp4" autoplay muted loop playsinline></video>
+                    <p>Pool Villa</p>
+                </div>
+                <div class="video">
+                    <video src="video/restaurant.mp4" autoplay muted loop playsinline></video>
+                    <p>Rooftop Dining</p>
+                </div>
+            </div>
+
+            <div class="mor">
+                <div class="video">
+                    <video src="video/spa.mp4" autoplay muted loop playsinline></video>
+                    <p>Spa Ritual</p>
+                </div>
+                <div class="video">
+                    <video src="video/hiking.mp4" autoplay muted loop playsinline></video>
+                    <p>Misty Valley</p>
+                </div>
+                <div class="video">
+                    <video src="video/gallery-6.mp4" autoplay muted loop playsinline></video>
+                    <p>Rainforest Trails</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-dotor">
+            <h2>BRICK Hotel</h2>
+            <p class="uria">A quieter kind of luxury.</p>
+            <nav class="last">
+                <a href="home.html">Home</a>
+                <a href="Rooms.html">Rooms</a>
+                <a href="experience.html">Experience</a>
+                <a href="hotel about us/abooutus.html">About Us</a>
+            </nav>
+            <div class="footer-dood">
+                © BRICK Hotel
+                <a href="#top" class="deeshee">Back to top <span>↑</span></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
